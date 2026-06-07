@@ -1,0 +1,32 @@
+# Python virtual environment and caches
+ml-model/venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# ML weights and mock data
+ml-model/mock_dataset/
+ml-model/models/best_model.pth
+ml-model/models/training_history.png
+ml-model/models/history.json
+
+# Local Databases
+database/*.db
+
+# Flutter build and dependency files
+mobile-app/.dart_tool/
+mobile-app/.packages
+mobile-app/.flutter-plugins
+mobile-app/.flutter-plugins-dependencies
+mobile-app/build/
+mobile-app/ios/Flutter/Generated.xcconfig
+mobile-app/ios/Flutter/flutter_export_environment.sh
+
+# IDE configurations
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
